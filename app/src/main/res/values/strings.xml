@@ -1,0 +1,20 @@
+<resources>
+
+    <!-- App Name -->
+    <string name="app_name">Tracify</string>
+
+    <!-- Lock Screen -->
+    <string name="locked">Locked</string>
+    <string name="device_protected">DEVICE PROTECTED</string>
+    <string name="device_locked_msg">This device is locked.&#10;Enter Recovery Key.</string>
+
+    <!-- Input -->
+    <string name="enter_key">Enter Recovery Key</string>
+
+    <!-- Button -->
+    <string name="unlock_now">UNLOCK NOW</string>
+
+    <!-- Footer -->
+    <string name="tracify_footer">TRACIFY SECURITY SYSTEM</string>
+
+</resources>

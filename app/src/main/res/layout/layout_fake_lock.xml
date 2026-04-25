@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#000000"
+    android:gravity="center"
+    android:orientation="vertical"
+    android:padding="20dp">
+
+    <!--Lock Icon -->
+    <ImageView
+        android:layout_width="80dp"
+        android:layout_height="80dp"
+        android:src="@android:drawable/ic_lock_lock"
+        android:layout_marginBottom="20dp"
+        android:contentDescription="@string/locked" />
+
+    <!--Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/device_protected"
+        android:textColor="#FF0000"
+        android:textSize="24sp"
+        android:textStyle="bold" />
+
+    <!--Message -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="@string/device_locked_msg"
+        android:textColor="#FFFFFF"
+        android:textSize="14sp" />
+
+    <!--Input Field -->
+    <EditText
+        android:id="@+id/etUnlockCode"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="30dp"
+        android:hint="@string/enter_key"
+        android:textColor="#FFFFFF"
+        android:textColorHint="#888888"
+        android:background="@android:drawable/edit_text"
+        android:padding="12dp" />
+
+    <!--Unlock Button -->
+    <Button
+        android:id="@+id/btnUnlock"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="20dp"
+        android:text="@string/unlock_now"
+        android:background="#4CAF50"
+        android:textColor="#FFFFFF" />
+
+    <!--Footer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="40dp"
+        android:text="@string/tracify_footer"
+        android:textColor="#444444"
+        android:textSize="12sp" />
+
+</LinearLayout>
